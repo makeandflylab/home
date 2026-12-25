@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://makeandfly.com/sitemap.xml
